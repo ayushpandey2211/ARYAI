@@ -1,0 +1,242 @@
+{
+  "Tulsi (Holy Basil)": {
+    "description": "The 'Queen of Herbs' in Ayurveda. A sacred plant with powerful adaptogenic and antimicrobial properties.",
+    "dosage": "2-3 fresh leaves daily or 1 tsp dried powder with honey",
+    "benefits": [
+      "Boosts immunity",
+      "Relieves respiratory issues",
+      "Reduces stress",
+      "Anti-inflammatory"
+    ],
+    "precautions": "Avoid during pregnancy. May interact with blood-thinning medications.",
+    "category": "Adaptogen / Immunomodulator"
+  },
+  "Ashwagandha": {
+    "description": "One of the most powerful adaptogenic herbs in Ayurveda, known for restoring vitality.",
+    "dosage": "300-500mg supplement or 1 tsp powder in warm milk twice daily",
+    "benefits": [
+      "Reduces stress & anxiety",
+      "Improves strength",
+      "Enhances sleep",
+      "Boosts testosterone"
+    ],
+    "precautions": "Avoid during pregnancy. Not for hyperthyroid patients.",
+    "category": "Adaptogen / Nervine Tonic"
+  },
+  "Turmeric": {
+    "description": "The golden spice with curcumin \u2014 one of nature's most potent anti-inflammatory compounds.",
+    "dosage": "1/2 tsp powder with black pepper in warm milk (golden milk) daily",
+    "benefits": [
+      "Powerful anti-inflammatory",
+      "Antioxidant",
+      "Joint health",
+      "Liver support"
+    ],
+    "precautions": "High doses may cause stomach upset. Avoid with blood thinners.",
+    "category": "Anti-inflammatory / Antioxidant"
+  },
+  "Ginger": {
+    "description": "A universal remedy \u2014 warming, carminative, and antinausea herb used worldwide.",
+    "dosage": "1-2 inch fresh ginger in tea or 1 tsp dry powder twice daily",
+    "benefits": [
+      "Relieves nausea",
+      "Aids digestion",
+      "Anti-inflammatory",
+      "Immune support"
+    ],
+    "precautions": "Avoid large doses with blood thinners. May increase bleeding risk.",
+    "category": "Digestive / Anti-nausea"
+  },
+  "Neem": {
+    "description": "The 'Village Pharmacy' of India \u2014 antibacterial, antifungal, and blood purifying.",
+    "dosage": "Neem leaf powder 500mg twice daily or 5-10 fresh leaves",
+    "benefits": [
+      "Purifies blood",
+      "Treats skin conditions",
+      "Antifungal",
+      "Controls blood sugar"
+    ],
+    "precautions": "Not for pregnant women or children under 12 in large doses.",
+    "category": "Antibacterial / Blood Purifier"
+  },
+  "Amla (Indian Gooseberry)": {
+    "description": "The richest natural source of Vitamin C \u2014 a cornerstone of Ayurvedic rejuvenation.",
+    "dosage": "1-2 fresh amla or 1 tsp amla powder daily",
+    "benefits": [
+      "Highest Vitamin C source",
+      "Hair growth",
+      "Immunity booster",
+      "Digestive health"
+    ],
+    "precautions": "May lower blood sugar. Use cautiously with diabetes medication.",
+    "category": "Rasayana / Immunomodulator"
+  },
+  "Brahmi": {
+    "description": "The brain herb \u2014 enhances cognitive function, memory, and reduces anxiety.",
+    "dosage": "300mg extract or 1 tsp powder with ghee twice daily",
+    "benefits": [
+      "Memory enhancement",
+      "Reduces anxiety",
+      "Neuroprotective",
+      "Better focus"
+    ],
+    "precautions": "May cause drowsiness. Avoid with sedatives.",
+    "category": "Nootropic / Nervine"
+  },
+  "Triphala": {
+    "description": "The classic three-fruit formula (Amla, Bibhitaki, Haritaki) for complete body cleansing.",
+    "dosage": "1 tsp powder in warm water before bed",
+    "benefits": [
+      "Gentle laxative",
+      "Detoxification",
+      "Eye health",
+      "Digestive balance"
+    ],
+    "precautions": "Not during pregnancy. May cause loose stools initially.",
+    "category": "Digestive / Detox"
+  },
+  "Giloy (Guduchi)": {
+    "description": "The 'Amrit' (nectar) of Ayurveda \u2014 a miraculous immunity-boosting climber.",
+    "dosage": "1-2 tsp juice or 500mg powder twice daily",
+    "benefits": [
+      "Fever management",
+      "Immunity boost",
+      "Anti-diabetic",
+      "Anti-arthritic"
+    ],
+    "precautions": "Monitor blood sugar levels. May potentiate immunosuppressants.",
+    "category": "Immunomodulator / Antipyretic"
+  },
+  "Shatavari": {
+    "description": "The female tonic of Ayurveda \u2014 supports hormonal health and reproductive wellness.",
+    "dosage": "1-2 tsp powder with warm milk twice daily",
+    "benefits": [
+      "Hormonal balance",
+      "Menstrual health",
+      "Lactation support",
+      "Adaptogenic"
+    ],
+    "precautions": "Avoid with estrogen-sensitive conditions.",
+    "category": "Female Tonic / Adaptogen"
+  },
+  "Mulethi (Licorice)": {
+    "description": "The sweet root with remarkable respiratory and gastrointestinal healing powers.",
+    "dosage": "1-2g powder or tea from root twice daily",
+    "benefits": [
+      "Soothes throat",
+      "Ulcer healing",
+      "Liver protection",
+      "Anti-inflammatory"
+    ],
+    "precautions": "Avoid with high blood pressure. Don't use for more than 4 weeks continuously.",
+    "category": "Respiratory / Gastrointestinal"
+  },
+  "Arjuna": {
+    "description": "The heart herb \u2014 strengthens cardiac muscles and supports cardiovascular health.",
+    "dosage": "500mg bark powder twice daily with warm milk",
+    "benefits": [
+      "Heart strengthening",
+      "Lowers blood pressure",
+      "Cholesterol management",
+      "Cardioprotective"
+    ],
+    "precautions": "Consult doctor if on heart medications.",
+    "category": "Cardiovascular / Cardiotonic"
+  },
+  "Moringa": {
+    "description": "The 'Miracle Tree' \u2014 packed with vitamins, minerals and amino acids.",
+    "dosage": "1-2 tsp leaf powder or capsule daily",
+    "benefits": [
+      "Nutrient powerhouse",
+      "Anti-inflammatory",
+      "Blood sugar control",
+      "Energy boost"
+    ],
+    "precautions": "Avoid in pregnancy (may cause contractions).",
+    "category": "Nutritive / Anti-inflammatory"
+  },
+  "Fennel Seeds": {
+    "description": "The digestive superstar \u2014 carminative seeds that soothe the gut and freshen breath.",
+    "dosage": "1 tsp seeds after meals or as tea",
+    "benefits": [
+      "Relieves gas/bloating",
+      "Freshens breath",
+      "Digestive aid",
+      "Antispasmodic"
+    ],
+    "precautions": "Large amounts may cause hormonal effects.",
+    "category": "Carminative / Digestive"
+  },
+  "Cinnamon": {
+    "description": "The sweet spice that regulates blood sugar and fights infections naturally.",
+    "dosage": "1/2 tsp powder daily in food or tea",
+    "benefits": [
+      "Blood sugar control",
+      "Antimicrobial",
+      "Cholesterol reduction",
+      "Antioxidant"
+    ],
+    "precautions": "Ceylon cinnamon preferred. Cassia cinnamon in high doses may harm liver.",
+    "category": "Antidiabetic / Antimicrobial"
+  },
+  "Cardamom": {
+    "description": "The queen of spices \u2014 aromatic and healing for digestion and respiratory health.",
+    "dosage": "2-3 pods in tea or 1/4 tsp powder twice daily",
+    "benefits": [
+      "Digestive aid",
+      "Breath freshener",
+      "Blood pressure regulation",
+      "Antioxidant"
+    ],
+    "precautions": "Generally safe. High doses may lower blood pressure excessively.",
+    "category": "Digestive / Aromatic"
+  },
+  "Peppermint": {
+    "description": "The cooling herb with menthol that provides instant relief from headaches and nausea.",
+    "dosage": "Tea from leaves or 1-2 drops essential oil applied topically for headache",
+    "benefits": [
+      "Headache relief",
+      "Digestive comfort",
+      "Cooling effect",
+      "Decongestant"
+    ],
+    "precautions": "Don't apply near eyes. Avoid in infants.",
+    "category": "Analgesic / Carminative"
+  },
+  "Chamomile": {
+    "description": "The calming daisy \u2014 nature's gentle sedative for sleep and anxiety.",
+    "dosage": "1-2 cups chamomile tea daily, especially before bed",
+    "benefits": [
+      "Sleep promotion",
+      "Anxiety relief",
+      "Anti-inflammatory",
+      "Skin soothing"
+    ],
+    "precautions": "Avoid if allergic to ragweed. May interact with blood thinners.",
+    "category": "Sedative / Anxiolytic"
+  },
+  "Fenugreek": {
+    "description": "The ancient seed with bitter wisdom \u2014 regulates blood sugar and hormonal health.",
+    "dosage": "1-2 tsp soaked seeds daily or 1g extract",
+    "benefits": [
+      "Blood sugar control",
+      "Cholesterol reduction",
+      "Lactation support",
+      "Anti-inflammatory"
+    ],
+    "precautions": "May lower blood sugar too much with medication. Avoid in pregnancy.",
+    "category": "Antidiabetic / Hormonal"
+  },
+  "Black Seed (Kalonji)": {
+    "description": "'A remedy for all diseases except death' \u2014 the prophetic medicine of Islam and Unani.",
+    "dosage": "1 tsp of seeds or oil daily in honey",
+    "benefits": [
+      "Immune booster",
+      "Allergy relief",
+      "Asthma management",
+      "Anti-inflammatory"
+    ],
+    "precautions": "Avoid high doses in pregnancy. May lower blood pressure.",
+    "category": "Immunomodulator / Anti-allergic"
+  }
+}

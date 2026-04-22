@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ARYAI – Herbal Medicine Encyclopedia</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1a5c38; --primary-light: #2d8a57; --accent: #f4a261;
+      --bg: #f7f9f6; --border: #d4e6d4; --muted: #6b7c6b;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); }
+    .navbar { background: linear-gradient(135deg, #0d3d22, #1a5c38) !important; padding: 0.9rem 2rem; }
+    .navbar-brand { font-family: 'Playfair Display', serif; font-size: 1.6rem; color: #fff !important; }
+    .navbar-brand span { color: var(--accent); }
+    .nav-link { color: rgba(255,255,255,0.85) !important; }
+    .nav-link:hover { color: var(--accent) !important; }
+    
+    .page-hero {
+      background: linear-gradient(135deg, #0d3d22, #2d8a57);
+      padding: 3rem 2rem;
+      color: #fff;
+      text-align: center;
+    }
+    .page-hero h1 { font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 0.5rem; }
+    .page-hero p { color: rgba(255,255,255,0.75); }
+
+    .filter-bar { background: #fff; padding: 1rem 2rem; border-bottom: 1px solid var(--border); }
+    .filter-bar input {
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 0.6rem 1rem 0.6rem 2.5rem;
+      width: 300px;
+      outline: none;
+    }
+    .filter-bar input:focus { border-color: var(--primary-light); }
+    .filter-wrap { position: relative; display: inline-block; }
+    .filter-wrap i { position: absolute; left: 0.75rem; top: 50%; transform: translateY(-50%); color: var(--muted); }
+
+    .main { padding: 2rem 1rem; }
+    .med-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      height: 100%;
+      transition: all 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+    .med-card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.1); transform: translateY(-3px); }
+    .med-card::after {
+      content: '🌿';
+      position: absolute;
+      right: 1rem; top: 1rem;
+      font-size: 2rem;
+      opacity: 0.15;
+    }
+    .med-name { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--primary); margin-bottom: 0.3rem; }
+    .med-category {
+      font-size: 0.72rem; color: var(--accent); background: #fff3e8;
+      border: 1px solid #fdd5a8; display: inline-block;
+      padding: 0.15rem 0.6rem; border-radius: 50px; margin-bottom: 0.8rem;
+    }
+    .med-desc { font-size: 0.82rem; color: #555; line-height: 1.5; margin-bottom: 0.8rem; }
+    .med-dosage { background: #f0f7f2; border-radius: 8px; padding: 0.5rem 0.75rem; font-size: 0.78rem; color: var(--primary); margin-bottom: 0.6rem; }
+    .med-dosage i { color: var(--accent); }
+    .benefit-tag { display: inline-block; background: #e8f5ee; color: var(--primary); padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.72rem; margin: 0.1rem; }
+    footer { background: #0a2a15; color: rgba(255,255,255,0.6); text-align: center; padding: 1.5rem; font-size: 0.82rem; }
+    footer span { color: var(--accent); }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/"><i class="fas fa-leaf me-2"></i>ARY<span>AI</span></a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="/"><i class="fas fa-home me-1"></i>Predictor</a></li>
+        <li class="nav-item"><a class="nav-link active" href="/medicines"><i class="fas fa-mortar-pestle me-1"></i>Medicines</a></li>
+        <li class="nav-item"><a class="nav-link" href="/about"><i class="fas fa-info-circle me-1"></i>About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <h1>🌿 Herbal Medicine Encyclopedia</h1>
+  <p>Explore our complete database of {{ medicines|length }} AI-indexed herbal medicines</p>
+</div>
+
+<div class="filter-bar">
+  <div class="filter-wrap">
+    <i class="fas fa-search"></i>
+    <input type="text" id="search" placeholder="Search herbs..." oninput="filterCards(this.value)">
+  </div>
+  <span class="ms-3 text-muted" style="font-size:0.85rem">{{ medicines|length }} herbs indexed</span>
+</div>
+
+<div class="main">
+  <div class="container">
+    <div class="row g-4" id="cardGrid">
+      {% for name, info in medicines.items() %}
+      <div class="col-md-6 col-lg-4 med-col" data-name="{{ name.lower() }}" data-cat="{{ info.category.lower() }}">
+        <div class="med-card">
+          <div class="med-name">{{ name }}</div>
+          <div class="med-category"><i class="fas fa-tag me-1"></i>{{ info.category }}</div>
+          <p class="med-desc">{{ info.description }}</p>
+          <div class="med-dosage"><i class="fas fa-pills me-1"></i>{{ info.dosage }}</div>
+          <div>
+            {% for b in info.benefits %}
+            <span class="benefit-tag">{{ b }}</span>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<footer><p>🌿 <span>ARYAI</span> — Herbal Medicine Encyclopedia</p></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function filterCards(val) {
+  const q = val.toLowerCase();
+  document.querySelectorAll('.med-col').forEach(col => {
+    const match = col.dataset.name.includes(q) || col.dataset.cat.includes(q);
+    col.classList.toggle('hidden', !!q && !match);
+  });
+}
+</script>
+</body>
+</html>
